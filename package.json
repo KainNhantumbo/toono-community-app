@@ -94,7 +94,7 @@
     "@vitejs/plugin-react-swc": "^4.3.1",
     "autoprefixer": "^10.4.19",
     "eslint": "^10.5.0",
-    "eslint-plugin-react-hooks": "^4.6.0",
+    "eslint-plugin-react-hooks": "^7.1.1",
     "eslint-plugin-react-refresh": "^0.4.6",
     "postcss": "^8.5.25",
     "postcss-nesting": "^14.0.3",
