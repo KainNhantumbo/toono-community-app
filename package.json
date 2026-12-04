@@ -6,6 +6,10 @@
   "description": "Toono Developer Community Website",
   "websiteName": "Toono Community",
   "url": "https://toono-community.vercel.app",
+  "engines": {
+    "node": ">=v26.14.0",
+    "npm": ">=11.21.3"
+  },
   "author": {
     "name": "Kain Nhantumbo",
     "email": "nhantumbok@gmail.com",
